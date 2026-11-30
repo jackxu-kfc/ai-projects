@@ -1,0 +1,13 @@
+# 密钥（绝对不能上传）
+.env
+
+# 向量数据库数据（生成的）
+chroma_db/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 个人/无关文件
+实验结果一.jpg
+docs/郭一焜简历 .pdf

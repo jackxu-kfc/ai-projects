@@ -1,0 +1,8 @@
+openai>=1.30,<2
+chromadb
+pypdf
+python-docx
+streamlit
+fastapi
+uvicorn
+python-dotenv
