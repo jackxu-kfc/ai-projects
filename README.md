@@ -1,4 +1,4 @@
-# RAG 知识库问答系统
+# 大模型应用项目（RAG + Agent）
 
 一个基于**检索增强生成（RAG）**的知识库问答系统，支持多格式文档上传，实现「文档解析 → 切块 → 向量检索 → 带引用生成」的完整流程。
 
@@ -76,6 +76,7 @@ project1-rag/
 ├── rag_v2.py         # 第二版：多格式 + 重叠切分 + Chroma
 ├── api.py            # FastAPI 后端接口
 ├── app.py            # Streamlit 网页界面
+├── agent.py          # AI Agent（Function Calling 调用工具）
 ├── docs/             # 待检索的文档
 └── knowledge.txt     # 示例知识库
 ```
